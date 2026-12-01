@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: 节能评估服务采购商机助手
+display_name_en: Energy Assessment Procurement Radar
+short_description: 发现并初筛节能评估服务采购公告候选，保留原文和核验边界
+description: 查询并整理节能评估、节能审查及节能报告编制等服务采购公告候选；区分直接相关与邻近服务，保留来源、阶段和待核验事项，不推断投标资格或完整市场覆盖。
+default_prompt: 使用 $jie-neng-ping-gu-fu-wu-cai-gou-shang-ji 查询节能评估服务采购候选，先按默认首页范围返回并保留公告原文链接。
+examples_zh:
+  - 查近30天全国节能评估服务采购公告，先看首页并说明哪些只是标题命中。
+  - 找节能审查、节能报告编制相关的采购意向和招标信息，保留原文链接。
+  - 对比这几条节能服务采购公告的阶段、采购人和已披露金额，缺失项标待核验。
+examples_en:
+  - Find energy assessment service notices nationwide from the last 30 days; show only the first page and label title-only matches.
+  - Find procurement intentions and tenders for energy reviews or energy-saving reports, preserving source links.
+  - Compare these energy-service notices by stage, buyer, and disclosed amount; mark missing facts for verification.
+interface:
+  display_name: 节能评估服务采购商机助手
+  short_description: 发现并初筛节能评估服务采购公告候选，保留原文和核验边界
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $jie-neng-ping-gu-fu-wu-cai-gou-shang-ji 查询节能评估服务采购候选，先按默认首页范围返回并保留公告原文链接。
